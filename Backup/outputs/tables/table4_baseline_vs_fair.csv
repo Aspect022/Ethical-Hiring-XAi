@@ -1,0 +1,4 @@
+Metric,Baseline (RF),(DemoParity),(DemoParity) Improvement,(EqualOdds),(EqualOdds) Improvement
+Accuracy,0.8572,0.8372,-0.02,0.8443,-0.0129
+Disparate Impact,0.3363,0.946,0.6096,0.5472,0.2109
+Demographic Parity Diff,0.1774,0.0095,-0.1679,0.1081,-0.0693

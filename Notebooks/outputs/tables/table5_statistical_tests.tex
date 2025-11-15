@@ -1,0 +1,16 @@
+\begin{table}
+\caption{Statistical Significance Tests}
+\label{tab:stats}
+\begin{tabular}{llrrl}
+\toprule
+Test & Comparison & Statistic & P-value & Significant \\
+\midrule
+T-test (Accuracy) & Baseline vs Fair Models & -0.2806 & 0.7871 & No \\
+T-test (Disparate Impact) & Baseline vs Fair Models & -2.1826 & 0.0654 & No \\
+Cohen's d (Disparate Impact) & Baseline vs Fair Models & 2.0308 & NaN & Large \\
+95% CI (Accuracy) & All Models & 0.8214 & NaN & [0.7405, 0.9024] \\
+95% CI (Disparate Impact) & All Models & 0.4690 & NaN & [0.2873, 0.6507] \\
+95% CI (F1-Score) & All Models & 0.6549 & NaN & [0.6041, 0.7056] \\
+\bottomrule
+\end{tabular}
+\end{table}

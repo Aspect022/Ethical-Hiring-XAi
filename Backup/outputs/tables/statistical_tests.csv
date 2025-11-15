@@ -1,0 +1,7 @@
+Test,Comparison,Statistic,P-value,Significant
+T-test (Accuracy),Baseline vs Fair Models,-0.27804759009579755,0.7890093676006645,No
+T-test (Disparate Impact),Baseline vs Fair Models,-2.286068063449859,0.05613190458287518,No
+Cohen's d (Disparate Impact),Baseline vs Fair Models,2.1192899526896025,,Large
+95% CI (Accuracy),All Models,0.8213658153777915,,"[0.7404, 0.9023]"
+95% CI (Disparate Impact),All Models,0.47172931855957345,,"[0.2885, 0.6549]"
+95% CI (F1-Score),All Models,0.6549003818313005,,"[0.6041, 0.7057]"
