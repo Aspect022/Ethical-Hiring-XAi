@@ -5,12 +5,15 @@
 \toprule
 Test & Comparison & Statistic & P-value & Significant \\
 \midrule
-T-test (Accuracy) & Baseline vs Fair Models & -0.2806 & 0.7871 & No \\
-T-test (Disparate Impact) & Baseline vs Fair Models & -2.1826 & 0.0654 & No \\
-Cohen's d (Disparate Impact) & Baseline vs Fair Models & 2.0308 & NaN & Large \\
-95% CI (Accuracy) & All Models & 0.8214 & NaN & [0.7405, 0.9024] \\
-95% CI (Disparate Impact) & All Models & 0.4690 & NaN & [0.2873, 0.6507] \\
-95% CI (F1-Score) & All Models & 0.6549 & NaN & [0.6041, 0.7056] \\
+T-test (Accuracy) & Baseline vs Fair Models & -0.3751 & 0.7163 & No \\
+T-test (Disparate Impact) & Baseline vs Fair Models & -2.1316 & 0.0619 & No \\
+Cohen's d (Accuracy) & Baseline vs Fair Models & 0.2351 & NaN & Small \\
+Cohen's d (Disparate Impact) & Baseline vs Fair Models & 1.3361 & NaN & Large \\
+Cohen's d (F1-Score) & Baseline vs Fair Models & -0.4108 & NaN & Small \\
+ANOVA (Accuracy across constraints) & All Fairness Constraints & NaN & NaN & No \\
+95% CI (Accuracy) & All Models & 0.8243 & NaN & [0.7607, 0.8879] \\
+95% CI (Disparate Impact) & All Models & 0.4881 & NaN & [0.3354, 0.6407] \\
+95% CI (F1-Score) & All Models & 0.6534 & NaN & [0.6133, 0.6935] \\
 \bottomrule
 \end{tabular}
 \end{table}

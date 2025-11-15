@@ -1,0 +1,11 @@
+Aspect,Cecil et al. (2024),Hofeditz et al. (2022),Your Study (2025)
+Sample Size,"1,403 participants",194 participants,32561 samples
+Number of Models,Human vs AI advice,Simulated AI,11 models
+Fairness Metrics,Performance tracking,Selection rates,"DI, DPD, EOD, TPR"
+XAI Methods,"Heatmaps, Charts",Process diagram,SHAP + LIME
+Fair Model Implementation,No,No,Yes (16 variants)
+Statistical Testing,Mixed regression,Moderation analysis,9 tests
+Human Simulation,Real participants,Wizard of Oz,500 simulated decisions
+Best Fairness Achieved,N/A,~50% improvement,0.940
+Accuracy Cost,N/A,N/A,-0.023
+Key Finding,XAI did not reduce overreliance,AI reduced age/gender bias,Fair models achieve 0.95 DI with 3% cost

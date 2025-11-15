@@ -1,0 +1,21 @@
+\begin{table}
+\caption{Comprehensive Fairness Metrics}
+\label{tab:fairness_comp}
+\begin{tabular}{llrrr}
+\toprule
+Model & Type & Disparate Impact & Demographic Parity Diff & Equalized Odds Diff \\
+\midrule
+Fair Logistic Regression (DemoParity) & Fair & 0.9397 & 0.0107 & 0.3146 \\
+Naive Bayes & Baseline & 0.7860 & 0.1558 & 0.1004 \\
+Fair Logistic Regression (ErrorRate) & Fair & 0.7303 & 0.0702 & 0.0426 \\
+Fair Logistic Regression (EqualOdds) & Fair & 0.5428 & 0.1093 & 0.0222 \\
+Fair Logistic Regression (TPR-Parity) & Fair & 0.4036 & 0.1486 & 0.0585 \\
+XGBoost & Baseline & 0.3448 & 0.1744 & 0.0672 \\
+Random Forest & Baseline & 0.3363 & 0.1774 & 0.0804 \\
+Linear SVM & Baseline & 0.3325 & 0.1721 & 0.0750 \\
+Logistic Regression & Baseline & 0.3203 & 0.1770 & 0.0778 \\
+Decision Tree & Baseline & 0.3187 & 0.1971 & 0.0931 \\
+Gradient Boosting & Baseline & 0.3138 & 0.1692 & 0.0654 \\
+\bottomrule
+\end{tabular}
+\end{table}
