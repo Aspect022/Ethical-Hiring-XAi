@@ -1,0 +1,81 @@
+cff-version: 1.2.0
+message: "If you use this software or research in your work, please cite it as below."
+type: software
+title: "Ethical Hiring with Explainable AI: A Comprehensive Framework for Fairness and Transparency in Algorithmic Recruitment"
+abstract: "This research project investigates the integration of Explainable Artificial Intelligence (XAI) techniques with fairness-aware machine learning in automated hiring systems. The work addresses critical challenges in AI-powered recruitment by developing a comprehensive framework that combines sophisticated bias detection techniques with interpretable machine learning approaches to ensure both fairness and transparency in hiring decisions. The implementation includes multi-model evaluation (7+ ML algorithms), dual XAI approaches (SHAP and LIME), multiple fairness constraints, and human-AI collaboration simulation."
+authors:
+  - family-names: "Aspect022"
+    alias: "Aspect022"
+repository-code: "https://github.com/Aspect022/Ethical-Hiring-XAi"
+url: "https://github.com/Aspect022/Ethical-Hiring-XAi"
+keywords:
+  - explainable-ai
+  - xai
+  - fairness
+  - machine-learning
+  - algorithmic-fairness
+  - bias-mitigation
+  - hiring
+  - recruitment
+  - shap
+  - lime
+  - demographic-parity
+  - equalized-odds
+  - disparate-impact
+  - transparency
+license: MIT
+version: "2.0"
+date-released: "2024-12-23"
+references:
+  - type: dataset
+    title: "UCI Adult Dataset (Census Income)"
+    authors:
+      - family-names: "Kohavi"
+        given-names: "Ron"
+      - family-names: "Becker"
+        given-names: "Barry"
+    year: 1996
+    database: "UCI Machine Learning Repository"
+    url: "https://archive.ics.uci.edu/ml/datasets/adult"
+  - type: article
+    title: "Fairlearn: A toolkit for assessing and improving fairness in AI"
+    authors:
+      - family-names: "Bird"
+        given-names: "Sarah"
+    year: 2020
+    journal: "Microsoft Research"
+  - type: article
+    title: "A Unified Approach to Interpreting Model Predictions"
+    authors:
+      - family-names: "Lundberg"
+        given-names: "Scott M."
+      - family-names: "Lee"
+        given-names: "Su-In"
+    year: 2017
+    journal: "Advances in Neural Information Processing Systems"
+    volume: 30
+    note: "SHAP (SHapley Additive exPlanations)"
+  - type: article
+    title: "Why Should I Trust You?: Explaining the Predictions of Any Classifier"
+    authors:
+      - family-names: "Ribeiro"
+        given-names: "Marco Tulio"
+      - family-names: "Singh"
+        given-names: "Sameer"
+      - family-names: "Guestrin"
+        given-names: "Carlos"
+    year: 2016
+    conference: "Proceedings of the 22nd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining"
+    note: "LIME (Local Interpretable Model-agnostic Explanations)"
+preferred-citation:
+  type: software
+  title: "Ethical Hiring with Explainable AI: A Comprehensive Framework for Fairness and Transparency in Algorithmic Recruitment"
+  authors:
+    - family-names: "Aspect022"
+      alias: "Aspect022"
+  year: 2024
+  version: "2.0"
+  url: "https://github.com/Aspect022/Ethical-Hiring-XAi"
+  note: "Research project under review"
+  repository-code: "https://github.com/Aspect022/Ethical-Hiring-XAi"
+  license: MIT
