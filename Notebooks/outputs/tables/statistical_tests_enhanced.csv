@@ -1,10 +1,10 @@
 Test,Comparison,Baseline Mean,Fair Mean,Statistic,P-value,Significant
-T-test (Accuracy),Baseline vs Fair Models,0.8158189116272949,0.839091048671887,-0.375057381349076,0.7163036805161114,No
-T-test (Disparate Impact),Baseline vs Fair Models,0.3931977740675251,0.6540937226849611,-2.1316041086938142,0.06185997325471181,No
-Cohen's d (Accuracy),Baseline vs Fair Models,0.8158189116272949,0.839091048671887,0.23507965461190636,,Small
-Cohen's d (Disparate Impact),Baseline vs Fair Models,0.3931977740675251,0.6540937226849611,1.3360535815576389,,Large
-Cohen's d (F1-Score),Baseline vs Fair Models,0.6625919375098279,0.6373322111051272,-0.41080655542494204,,Small
+T-test (Accuracy),Baseline vs Fair Models,0.8158189116272949,0.8399355135882081,-0.3890612644986702,0.7062757808604436,No
+T-test (Disparate Impact),Baseline vs Fair Models,0.3931977740675251,0.6472794946085416,-2.12500311998451,0.06252722091948895,No
+Cohen's d (Accuracy),Baseline vs Fair Models,0.8158189116272949,0.8399355135882081,0.24385705289211274,,Small
+Cohen's d (Disparate Impact),Baseline vs Fair Models,0.3931977740675251,0.6472794946085416,1.3319161929258019,,Large
+Cohen's d (F1-Score),Baseline vs Fair Models,0.6625919375098279,0.6378142629574866,-0.40436246576558293,,Small
 ANOVA (Accuracy across constraints),All Fairness Constraints,,,,,No
-95% CI (Accuracy),All Models,,,0.8242815069162375,,"[0.7607, 0.8879]"
-95% CI (Disparate Impact),All Models,,,0.4880690281102291,,"[0.3354, 0.6407]"
-95% CI (F1-Score),All Models,,,0.6534065824535731,,"[0.6133, 0.6935]"
+95% CI (Accuracy),All Models,,,0.824588585067627,,"[0.7610, 0.8881]"
+95% CI (Disparate Impact),All Models,,,0.48559112699153106,,"[0.3366, 0.6346]"
+95% CI (F1-Score),All Models,,,0.6535818740362492,,"[0.6136, 0.6935]"

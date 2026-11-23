@@ -1,6 +1,0 @@
-Aspect,Base Paper 1 (Cecil et al.),Base Paper 2 (Hofeditz et al.),Your Study
-XAI Impact on Discrimination,XAI did not reduce overreliance,Mixed effects by context,XAI metrics: 0.744 avg
-AI Recommendation Effectiveness,Correct advice improved performance,Reduced age/gender discrimination,Best model: XGBoost
-Fairness Improvement,Not measured,Increased race discrimination,Fair models DI: 0.941
-Accuracy-Fairness Tradeoff,Not primary focus,Not explicitly measured,Avg accuracy drop: -0.016
-Human-AI Collaboration,Algorithm aversion observed,Wizard of Oz simulation,XAI improved selection by 0.390

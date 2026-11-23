@@ -246,12 +246,8 @@ fairness_constraints = {
 }
 
 # Select best performing models for fair variants
-# Note: Use sklearn-compatible models (not XGBoost due to DMatrix issues with fairlearn)
 top_models_for_fairness = {
     'Logistic Regression': LogisticRegression(max_iter=1000, random_state=42),
-    'Random Forest': RandomForestClassifier(n_estimators=50, max_depth=10, random_state=42, n_jobs=-1),
-    'Gradient Boosting': GradientBoostingClassifier(n_estimators=50, max_depth=5, random_state=42),
-    'Decision Tree': DecisionTreeClassifier(max_depth=8, random_state=42)
 }
 
 fair_models = {}
@@ -270,13 +266,6 @@ for model_name, base_estimator in top_models_for_fairness.items():
             # Create fresh instance of base estimator for each constraint
             if model_name == 'Logistic Regression':
                 estimator = LogisticRegression(max_iter=1000, random_state=42)
-            elif model_name == 'Random Forest':
-                estimator = RandomForestClassifier(n_estimators=50, max_depth=10, random_state=42, n_jobs=-1)
-            elif model_name == 'Gradient Boosting':
-                estimator = GradientBoostingClassifier(n_estimators=50, max_depth=5, random_state=42)
-            elif model_name == 'Decision Tree':
-                estimator = DecisionTreeClassifier(max_depth=8, random_state=42)
-            
             fair_model = ExponentiatedGradient(
                 estimator=estimator,
                 constraints=constraint,

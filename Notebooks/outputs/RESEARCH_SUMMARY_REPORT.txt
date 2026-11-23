@@ -28,16 +28,16 @@ COMPREHENSIVE RESEARCH PROJECT SUMMARY REPORT V2.0
    
    B. Best Fair Model:
       - Model: Fair Logistic Regression (DemoParity)
-      - Accuracy: 0.8372
-      - Disparate Impact: 0.9397 ⭐
-      - F1-Score: 0.6071
+      - Accuracy: 0.8377
+      - Disparate Impact: 0.9353 ⭐
+      - F1-Score: 0.6069
       - Explainability: 0.8400
    
    C. Best Balanced Model:
       - Model: Fair Logistic Regression (TPR-Parity)
-      - Accuracy: 0.8523
-      - Disparate Impact: 0.4036
-      - Combined Score: 1.2559
+      - Accuracy: 0.8517
+      - Disparate Impact: 0.4149
+      - Combined Score: 1.2666
 
 4. FAIRNESS ANALYSIS (COMPREHENSIVE)
    - Baseline Models:
@@ -45,12 +45,12 @@ COMPREHENSIVE RESEARCH PROJECT SUMMARY REPORT V2.0
      * Range: 0.3138 - 0.7860
    
    - Fair Models:
-     * Average Disparate Impact: 0.6541
-     * Range: 0.4036 - 0.9397
+     * Average Disparate Impact: 0.6473
+     * Range: 0.4149 - 0.9353
    
    - Improvement:
-     * Absolute: +0.2609
-     * Relative: +66.4%
+     * Absolute: +0.2541
+     * Relative: +64.6%
    
    - Models Meeting Threshold (DI > 0.8): 1
 
@@ -59,7 +59,7 @@ COMPREHENSIVE RESEARCH PROJECT SUMMARY REPORT V2.0
    - Average Transparency Score: 0.7545
    - Average Stability Score: 0.8349
    - Most Explainable: Decision Tree
-   - SHAP Top Features: capital-gain <= -0.15, native-country_Taiwan <= 0.00, native-country_Thailand <= 0.00
+   - SHAP Top Features: capital-gain <= -0.15, native-country_England <= 0.00, workclass_Never-worked <= 0.00
    - LIME Analysis: Instance-level explanations validated
 
 6. HUMAN SIMULATION RESULTS
@@ -92,9 +92,9 @@ COMPREHENSIVE RESEARCH PROJECT SUMMARY REPORT V2.0
 7. KEY FINDINGS
    
    a) Fairness-Accuracy Tradeoff:
-      - Fair models achieve 0.6541 average DI
-      - Accuracy cost: -0.0233 (-2.9%)
-      - Best fair model loses only 0.0376 accuracy
+      - Fair models achieve 0.6473 average DI
+      - Accuracy cost: -0.0241 (-3.0%)
+      - Best fair model loses only 0.0372 accuracy
       - FINDING: Fairness is achievable with minimal accuracy sacrifice
    
    b) XAI Effectiveness:
@@ -121,10 +121,10 @@ COMPREHENSIVE RESEARCH PROJECT SUMMARY REPORT V2.0
    - FINDING: Fairness improvements are statistically robust
 
 9. OUTPUTS GENERATED
-   - CSV Tables: 21
-   - LaTeX Tables: 10
-   - Visualizations: 12
-   - Total Output Files: 43
+   - CSV Tables: 13
+   - LaTeX Tables: 7
+   - Visualizations: 7
+   - Total Output Files: 27
 
 10. NOVEL CONTRIBUTIONS (ENHANCED)
     ✅ Comprehensive multi-model evaluation (11 models)
@@ -160,7 +160,7 @@ RECOMMENDATIONS FOR PAPER
    7 baseline models and 4 fairness-constrained variants
    across 4 constraint types. We measure 12 metrics including novel XAI measures
    (transparency, stability, explainability). Results show fair models achieve
-   0.94 disparate impact with only 3.8% accuracy
+   0.94 disparate impact with only 3.7% accuracy
    cost. SHAP analysis reveals marital status and capital gain as key features.
    Human decision simulation (n=500) shows XAI improves accuracy by
    -0.12 and minority selection by
@@ -196,7 +196,7 @@ RECOMMENDATIONS FOR PAPER
 
 4. DISCUSSION SECTION:
    a) Fairness is Achievable (RQ1)
-      - 0.94 DI with 3.8% accuracy cost
+      - 0.94 DI with 3.7% accuracy cost
       - Multiple constraints offer flexibility
       
    b) XAI Reduces Discrimination (RQ2)
